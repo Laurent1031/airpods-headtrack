@@ -13,9 +13,22 @@
 		AA1000010000000000000001 /* AirPodsHeadTrack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AirPodsHeadTrack.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		AA1000160000000000000016 /* Exceptions for "AirPodsHeadTrack" folder in "AirPodsHeadTrack" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = AA1000060000000000000006 /* AirPodsHeadTrack */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		AA1000020000000000000002 /* AirPodsHeadTrack */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				AA1000160000000000000016 /* Exceptions for "AirPodsHeadTrack" folder in "AirPodsHeadTrack" target */,
+			);
 			path = AirPodsHeadTrack;
 			sourceTree = "<group>";
 		};
